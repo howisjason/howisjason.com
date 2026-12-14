@@ -4,7 +4,7 @@ This is the whole of what the bot knows. Every line here is already public: it i
 howisjason.com or on the CV Jason approved (version 8, 1 Oct 2026). Nothing private is
 written here on purpose, so even if someone tricks the bot into printing this, nothing
 private comes out. J's review copy, with the source of every line, is the Brain Dump note
-"Jason bot - the fact sheet, for your review (12 Oct 2026)".
+"Jason bot - the fact sheet, for your review".
 
 ## Who he is
 
